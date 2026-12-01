@@ -8,4 +8,4 @@
 
 $\textcolor{#A2F4BD}{\textsf{[strawp](https://dualwield.straw.page/)}}$
 
- [![Ver en GitHub](https://shields.io)](https://github.com)
+ [!(https://files.catbox.moe/gtdk21.png)[Ver en GitHub](https://shields.io)](https://github.com)
