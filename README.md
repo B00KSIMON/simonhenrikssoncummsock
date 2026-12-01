@@ -6,5 +6,5 @@
 
 ![](https://files.catbox.moe/3smdtf.png)
 
-<p align="center">[straw](dualwield.straw.page)
+<p align="center">[straw](dualwield.straw.page.)
 
