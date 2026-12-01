@@ -6,4 +6,4 @@
 
 ![](https://files.catbox.moe/3smdtf.png)
 
-<p align="center">$\textcolor{#A2F4BD}{\textsf{[strawp](https://dualwield.straw.page/)}}$
+<p align="center"> $\textcolor{#A2F4BD}{\textsf{[strawp](https://dualwield.straw.page/)}}$
