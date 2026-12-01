@@ -7,6 +7,4 @@
 ![](https://files.catbox.moe/3smdtf.png)
 
 
-[normal link](https://www.google.com/)
-
-<a href="https://www.google.com/" style="color: black; text-decoration: underline;text-decoration-style: dotted;">custom link</a>
+<a href="dualwield.straw.page/" style="color: pink; text-decoration: underline;text-decoration-style: dotted;">custom link</a>
