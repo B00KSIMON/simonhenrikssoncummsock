@@ -8,5 +8,5 @@
 
 <p/>
 
-[straw](https://dualwield.straw.page/)
+<p align="center">[straw](https://dualwield.straw.page/)
 
