@@ -6,4 +6,5 @@
 
 ![](https://files.catbox.moe/3smdtf.png)
 
->$\textcolor{#A2F4BD}{\textsf{<a href="dualwield.straw.page/" style="color:#A2F4BD;text-decoration:underline;text-decoration-style:dotted;">straw</a>}}$ 
+<p align="center">[straw](dualwield.straw.page)
+
