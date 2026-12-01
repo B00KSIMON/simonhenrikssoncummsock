@@ -7,3 +7,5 @@
 ![](https://files.catbox.moe/3smdtf.png)
 
 $\textcolor{#A2F4BD}{\textsf{[strawp](https://dualwield.straw.page/)}}$
+
+ [![Ver en GitHub](https://shields.io)](https://github.com)
