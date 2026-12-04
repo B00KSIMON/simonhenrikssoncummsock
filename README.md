@@ -6,4 +6,6 @@
 
 ![](https://files.catbox.moe/3smdtf.png)
 
+</p>
+
 <p align="center"> <a href="Link"><img src="https://readme-typing-svg.demolab.com?font=Segoe+Script&size=13&duration=1&pause=5000&color=0000&center=true&vCenter=true&width=200&height=30&lines=name" alt="Typing SVG" /></a>
