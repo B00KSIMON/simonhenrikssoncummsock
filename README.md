@@ -11,4 +11,4 @@
 ![](https://files.catbox.moe/3smdtf.png)
 
 
-</p>[straw](https://dualwield.straw.page) , [unvale](https://unvale.io/nulliar?edit=true) , [yt](https://www.youtube.com/@nullphobic)</p>
+[straw](https://dualwield.straw.page) , [unvale](https://unvale.io/nulliar?edit=true) , [yt](https://www.youtube.com/@nullphobic)</p>
