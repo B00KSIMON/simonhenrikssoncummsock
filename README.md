@@ -11,4 +11,4 @@
 ![](https://files.catbox.moe/3smdtf.png)
 
 
-[straw](https://dualwield.straw.page) , [
+[straw](https://dualwield.straw.page)
