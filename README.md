@@ -1,5 +1,6 @@
 <p align="center">$\textcolor{#3BE5C7}{\textsf{aun no lo termino jaja wip}}$
 
+</p>
   
 <p align="center"><a href="https://hits.sh/github.com/simonhenrikssoncummsock/hits/"><img alt="Hits" src="https://hits.sh/github.com/simonhenrikssoncummsock.svg?style=plastic&label=BOOK&extraCount=1935&color=37efb3&labelColor=141539"/></a>
   
